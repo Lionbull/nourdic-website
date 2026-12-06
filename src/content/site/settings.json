@@ -2,7 +2,7 @@
   "fi": {
     "siteTitle": "Nourdic – pohjoisen vuodenaikojen tuoksut",
     "metaDescription": "Nourdic valmistaa tuoksuja käsin pienissä erissä Suomessa, pohjoisen vuodenaikojen innoittamana.",
-    "ogImage": "/uploads/placeholder-hero.svg",
+    "ogImage": "/uploads/placeholder-hero.webp",
     "brandSentence": "Pienissä erissä valmistettuja tuoksuja pohjoisen vuodenaikojen innoittamana.",
     "nav": {
       "products": "Tuotteet",
@@ -21,7 +21,7 @@
   "en": {
     "siteTitle": "Nourdic – scents of the Nordic seasons",
     "metaDescription": "Nourdic makes small-batch perfumes by hand in Finland, inspired by the Nordic seasons.",
-    "ogImage": "/uploads/placeholder-hero.svg",
+    "ogImage": "/uploads/placeholder-hero.webp",
     "brandSentence": "Small-batch perfumes inspired by the Nordic seasons.",
     "nav": {
       "products": "Products",

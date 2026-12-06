@@ -6,7 +6,7 @@
     "size": 50,
     "badge": "bestseller",
     "images": [
-      { "image": "/uploads/placeholder-product-01.svg", "alt": "Nº 01 Koivu & savu -hajuvesipullo hiekan sävyisellä taustalla" }
+      { "image": "/uploads/placeholder-product-01.webp", "alt": "Nº 01 Koivu & savu -hajuvesipullo hiekan sävyisellä taustalla" }
     ],
     "shopUrl": "https://shop.example.com/products/birch-and-smoke",
     "featured": true,
@@ -20,7 +20,7 @@
     "size": 50,
     "badge": "bestseller",
     "images": [
-      { "image": "/uploads/placeholder-product-01.svg", "alt": "Nº 01 Birch & Smoke perfume bottle on a sand background" }
+      { "image": "/uploads/placeholder-product-01.webp", "alt": "Nº 01 Birch & Smoke perfume bottle on a sand background" }
     ],
     "shopUrl": "https://shop.example.com/products/birch-and-smoke",
     "featured": true,

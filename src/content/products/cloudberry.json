@@ -6,7 +6,7 @@
     "size": 50,
     "badge": "limited",
     "images": [
-      { "image": "/uploads/placeholder-product-02.svg", "alt": "Nº 02 Lakka -hajuvesipullo hiekan sävyisellä taustalla" }
+      { "image": "/uploads/placeholder-product-02.webp", "alt": "Nº 02 Lakka -hajuvesipullo hiekan sävyisellä taustalla" }
     ],
     "shopUrl": "https://shop.example.com/products/cloudberry",
     "featured": true,
@@ -19,7 +19,7 @@
     "size": 50,
     "badge": "limited",
     "images": [
-      { "image": "/uploads/placeholder-product-02.svg", "alt": "Nº 02 Cloudberry perfume bottle on a sand background" }
+      { "image": "/uploads/placeholder-product-02.webp", "alt": "Nº 02 Cloudberry perfume bottle on a sand background" }
     ],
     "shopUrl": "https://shop.example.com/products/cloudberry",
     "featured": true,

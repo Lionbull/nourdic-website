@@ -6,7 +6,7 @@
     "size": 50,
     "badge": "limited",
     "images": [
-      { "image": "/uploads/placeholder-product-04.svg", "alt": "Nº 04 Amber Dusk -hajuvesipullo hiekan sävyisellä taustalla" }
+      { "image": "/uploads/placeholder-product-04.webp", "alt": "Nº 04 Amber Dusk -hajuvesipullo hiekan sävyisellä taustalla" }
     ],
     "shopUrl": "",
     "featured": false,
@@ -19,7 +19,7 @@
     "size": 50,
     "badge": "limited",
     "images": [
-      { "image": "/uploads/placeholder-product-04.svg", "alt": "Nº 04 Amber Dusk perfume bottle on a sand background" }
+      { "image": "/uploads/placeholder-product-04.webp", "alt": "Nº 04 Amber Dusk perfume bottle on a sand background" }
     ],
     "shopUrl": "",
     "featured": false,

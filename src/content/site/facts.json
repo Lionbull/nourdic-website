@@ -3,22 +3,22 @@
     "items": [
       {
         "text": "Ilmainen toimitus Suomessa yli [XX €] tilauksiin",
-        "image": "/uploads/placeholder-fact-1.svg",
+        "image": "/uploads/placeholder-fact-1.webp",
         "imageAlt": "Tuoksurasia kiven päällä"
       },
       {
         "text": "Jokainen pullo pakataan kierrätettävään, muovittomaan pakkaukseen",
-        "image": "/uploads/placeholder-fact-2.svg",
+        "image": "/uploads/placeholder-fact-2.webp",
         "imageAlt": "Kädet ja tuoksun pehmeä tekstuuri"
       },
       {
         "text": "Perustettu ja sekoitettu Suomessa, [kaupunki]",
-        "image": "/uploads/placeholder-fact-3.svg",
+        "image": "/uploads/placeholder-fact-3.webp",
         "imageAlt": "Nourdicin perustajan muotokuva"
       },
       {
         "text": "Ainesosat on valittu huolella ihoa ja luontoa ajatellen",
-        "image": "/uploads/placeholder-fact-4.svg",
+        "image": "/uploads/placeholder-fact-4.webp",
         "imageAlt": "Vettä ja kasveja pohjoisessa luonnossa"
       }
     ]
@@ -27,22 +27,22 @@
     "items": [
       {
         "text": "Free shipping in Finland on orders over [€XX]",
-        "image": "/uploads/placeholder-fact-1.svg",
+        "image": "/uploads/placeholder-fact-1.webp",
         "imageAlt": "A perfume box resting on a stone"
       },
       {
         "text": "Every bottle comes in recyclable, plastic-free packaging",
-        "image": "/uploads/placeholder-fact-2.svg",
+        "image": "/uploads/placeholder-fact-2.webp",
         "imageAlt": "Hands and the soft texture of a perfume"
       },
       {
         "text": "Founded and blended in [city], Finland",
-        "image": "/uploads/placeholder-fact-3.svg",
+        "image": "/uploads/placeholder-fact-3.webp",
         "imageAlt": "Portrait of the Nourdic founder"
       },
       {
         "text": "Ingredients chosen with care for skin and nature",
-        "image": "/uploads/placeholder-fact-4.svg",
+        "image": "/uploads/placeholder-fact-4.webp",
         "imageAlt": "Water and plants in Nordic nature"
       }
     ]

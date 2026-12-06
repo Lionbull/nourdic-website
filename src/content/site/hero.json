@@ -1,13 +1,13 @@
 {
   "fi": {
-    "image": "/uploads/placeholder-hero.svg",
+    "image": "/uploads/placeholder-hero.webp",
     "imageAlt": "Nourdic-hajuvesipullo pehmeässä valossa hiekan sävyisellä taustalla",
     "headline": "Tuoksu, hitaasti.",
     "subline": "Pienissä erissä valmistettuja tuoksuja pohjoisen vuodenaikojen innoittamana.",
     "buttonLabel": "Osta nyt"
   },
   "en": {
-    "image": "/uploads/placeholder-hero.svg",
+    "image": "/uploads/placeholder-hero.webp",
     "imageAlt": "A Nourdic perfume bottle in soft light against sand tones",
     "headline": "Scent, slowly.",
     "subline": "Small-batch perfumes inspired by the Nordic seasons.",

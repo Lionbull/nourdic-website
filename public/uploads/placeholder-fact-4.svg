@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
-  <rect width="800" height="1000" fill="#9FA59A"/>
-  <path d="M0 300 Q 200 260 400 300 T 800 300" stroke="#C3C7BE" stroke-width="10" fill="none"/>
-  <path d="M0 380 Q 200 340 400 380 T 800 380" stroke="#C3C7BE" stroke-width="6" fill="none" opacity="0.7"/>
-  <path d="M0 640 C 200 520, 520 760, 800 600 L 800 1000 L 0 1000 Z" fill="#6F776B"/>
-  <text x="32" y="964" font-family="Arial, sans-serif" font-size="24" fill="#F7F4EF" fill-opacity="0.75">Placeholder: water, nature</text>
-</svg>
