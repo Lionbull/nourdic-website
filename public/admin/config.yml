@@ -6,7 +6,7 @@ backend:
   name: github
   repo: Nourdic/nourdic-website
   branch: master
-  base_url: https://sveltia-cms-auth.SUBDOMAIN.workers.dev   # filled in at step 5
+  base_url: https://auth.nourdicscent.com
 
 site_url: https://nourdicscent.com
 media_folder: public/uploads
