@@ -1,7 +1,12 @@
 <section
   id="reviews"
-  class="relative mt-section overflow-hidden bg-sand lg:mt-section-lg"
+  class="relative mt-section touch-pan-y overflow-hidden bg-sand lg:mt-section-lg"
   [attr.aria-label]="strings().reviews.region"
+  [attr.tabindex]="count() > 1 ? 0 : null"
+  (keydown)="onKeydown($event)"
+  (pointerdown)="onPointerDown($event)"
+  (pointerup)="onPointerUp($event)"
+  (pointercancel)="onPointerCancel()"
 >
   <img [ngSrc]="reviews().backgroundImage" alt="" fill sizes="100vw" class="object-cover" />
   <div
@@ -27,7 +32,6 @@
 
         @if (count() > 1) {
           <div class="mt-10 flex items-center gap-4">
-            <div></div>
             <button
               type="button"
               class="flex size-12 items-center justify-center rounded-full border border-surface/80 text-surface transition-colors hover:bg-surface/15 focus-visible:outline-surface"
