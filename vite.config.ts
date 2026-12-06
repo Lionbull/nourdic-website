@@ -7,7 +7,7 @@ import angular from '@analogjs/vite-plugin-angular';
 import nitro from '@analogjs/vite-plugin-nitro';
 
 // https://vitejs.dev/config/
-export default defineConfig(({ mode }) => ({
+export default defineConfig(() => ({
   build: {
     target: ['es2020'],
   },
@@ -17,11 +17,9 @@ export default defineConfig(({ mode }) => ({
   plugins: [
     tailwindcss(),
     analog({
-      content: {
-        highlighter: 'shiki',
-      },
+      static: true,
       prerender: {
-        routes: ['/blog', '/blog/2022-12-27-my-first-post'],
+        routes: ['/', '/en'],
       },
     }),
     angular(),
@@ -31,7 +29,7 @@ export default defineConfig(({ mode }) => ({
     globals: true,
     environment: 'jsdom',
     setupFiles: ['src/test-setup.ts'],
-    include: ['**/*.spec.ts'],
+    include: ['src/**/*.spec.ts'],
     reporters: ['default'],
   },
 }));
