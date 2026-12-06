@@ -1,9 +1,9 @@
 {
   "fi": {
-    "siteTitle": "Nourdic – Pohjoisen tuoksut",
-    "metaDescription": "Nourdic on pieni suomalainen hajuvesitalo. Käsin sekoitettuja tuoksuja pohjoisen luonnosta. [Täydennä kuvaus]",
+    "siteTitle": "Nourdic – pohjoisen vuodenaikojen tuoksut",
+    "metaDescription": "Nourdic valmistaa tuoksuja käsin pienissä erissä Suomessa, pohjoisen vuodenaikojen innoittamana.",
     "ogImage": "/uploads/placeholder-hero.svg",
-    "brandSentence": "Pieniä eriä, hitaasti kypsytettyjä tuoksuja pohjoisesta. [Täydennä]",
+    "brandSentence": "Pienissä erissä valmistettuja tuoksuja pohjoisen vuodenaikojen innoittamana.",
     "nav": {
       "products": "Tuotteet",
       "drop": "Seuraava julkaisu",
@@ -14,14 +14,15 @@
     "phone": "+358 40 000 0000",
     "city": "[Kaupunki], Suomi",
     "social": [
-      { "platform": "Instagram", "url": "https://www.instagram.com/nourdic" }
+      { "platform": "Instagram", "url": "https://www.instagram.com/nourdic" },
+      { "platform": "TikTok", "url": "https://www.tiktok.com/@nourdic" }
     ]
   },
   "en": {
-    "siteTitle": "Nourdic – Scents of the North",
-    "metaDescription": "Nourdic is a small Finnish perfume house. Hand-blended scents from Nordic nature. [Complete description]",
+    "siteTitle": "Nourdic – scents of the Nordic seasons",
+    "metaDescription": "Nourdic makes small-batch perfumes by hand in Finland, inspired by the Nordic seasons.",
     "ogImage": "/uploads/placeholder-hero.svg",
-    "brandSentence": "Small batches of slowly matured scents from the North. [Complete]",
+    "brandSentence": "Small-batch perfumes inspired by the Nordic seasons.",
     "nav": {
       "products": "Products",
       "drop": "Next drop",
@@ -32,7 +33,8 @@
     "phone": "+358 40 000 0000",
     "city": "[City], Finland",
     "social": [
-      { "platform": "Instagram", "url": "https://www.instagram.com/nourdic" }
+      { "platform": "Instagram", "url": "https://www.instagram.com/nourdic" },
+      { "platform": "TikTok", "url": "https://www.tiktok.com/@nourdic" }
     ]
   }
 }

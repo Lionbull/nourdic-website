@@ -1,0 +1,28 @@
+{
+  "fi": {
+    "name": "Nº 04 Amber Dusk",
+    "description": "Meripihkaa, pihkaa ja kuivaa heinää",
+    "price": 95,
+    "size": 50,
+    "badge": "limited",
+    "images": [
+      { "image": "/uploads/placeholder-product-04.svg", "alt": "Nº 04 Amber Dusk -hajuvesipullo hiekan sävyisellä taustalla" }
+    ],
+    "shopUrl": "",
+    "featured": false,
+    "order": 4
+  },
+  "en": {
+    "name": "Nº 04 Amber Dusk",
+    "description": "Amber, resin and dry grass",
+    "price": 95,
+    "size": 50,
+    "badge": "limited",
+    "images": [
+      { "image": "/uploads/placeholder-product-04.svg", "alt": "Nº 04 Amber Dusk perfume bottle on a sand background" }
+    ],
+    "shopUrl": "",
+    "featured": false,
+    "order": 4
+  }
+}

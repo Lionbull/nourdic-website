@@ -23,7 +23,7 @@ function issuesOf(input: Record<string, unknown>) {
 }
 
 function product(slug: string, overrides: Record<string, unknown>) {
-  const base = files()[`/src/content/products/kuura.json`];
+  const base = files()[`/src/content/products/birch-and-smoke.json`];
   return {
     fi: { ...base.fi, ...overrides },
     en: { ...base.en, ...overrides },
@@ -71,10 +71,10 @@ describe('parseContentFiles', () => {
   it('puts every problem into one readable error message', () => {
     const input = files();
     input['/src/content/site/settings.json'].fi.email = 'not-an-email';
-    input['/src/content/products/kuura.json'].en.price = 'XX';
+    input['/src/content/products/birch-and-smoke.json'].en.price = 'XX';
 
     expect(() => parseContentFiles(input)).toThrow(
-      /2 problems[\s\S]*settings\.json > fi > email[\s\S]*kuura\.json > en > price/,
+      /2 problems[\s\S]*settings\.json > fi > email[\s\S]*birch-and-smoke\.json > en > price/,
     );
   });
 
@@ -101,8 +101,8 @@ describe('parseContentFiles', () => {
 
   it('rejects unknown badge keys and non-http shop links', () => {
     const input = files();
-    input['/src/content/products/kuura.json'].fi.badge = 'sale';
-    input['/src/content/products/kuura.json'].fi.shopUrl = 'shop.example.com';
+    input['/src/content/products/birch-and-smoke.json'].fi.badge = 'sale';
+    input['/src/content/products/birch-and-smoke.json'].fi.shopUrl = 'shop.example.com';
 
     expect(issuesOf(input).map((issue) => issue.path)).toEqual(['fi > badge', 'fi > shopUrl']);
   });
@@ -129,14 +129,14 @@ describe('parseContentFiles', () => {
 
   it('treats empty optional values as absent', () => {
     const input = files();
-    Object.assign(input['/src/content/products/kuura.json'].fi, {
+    Object.assign(input['/src/content/products/birch-and-smoke.json'].fi, {
       badge: '',
       size: null,
       shopUrl: '',
     });
 
-    const kuura = parseContentFiles(input).products.find((p) => p.slug === 'kuura')!;
-    expect(kuura.data.fi).toMatchObject({ badge: undefined, size: undefined, shopUrl: undefined });
+    const birch = parseContentFiles(input).products.find((p) => p.slug === 'birch-and-smoke')!;
+    expect(birch.data.fi).toMatchObject({ badge: undefined, size: undefined, shopUrl: undefined });
   });
 
   it('allows a drops file with no drops and no fallback', () => {
@@ -155,22 +155,22 @@ describe('resolveLocale', () => {
       const { slug, ...data } = product(`extra-${i}`, { order: 10 - i, featured: true });
       input[`/src/content/products/${slug}.json`] = data;
     }
-    input['/src/content/products/kuura.json'].fi.order = 99;
+    input['/src/content/products/birch-and-smoke.json'].fi.order = 99;
 
     const { featuredProducts, products } = resolveLocale(parseContentFiles(input), 'fi');
 
     expect(products.map((p) => p.order)).toEqual([...products.map((p) => p.order)].sort((a, b) => a - b));
     expect(featuredProducts).toHaveLength(MAX_FEATURED_PRODUCTS);
     expect(featuredProducts.every((p) => p.featured)).toBe(true);
-    expect(featuredProducts.map((p) => p.slug)).not.toContain('kuura');
+    expect(featuredProducts.map((p) => p.slug)).not.toContain('birch-and-smoke');
   });
 
   it('replaces review product slugs with the product itself', () => {
     const { reviews } = resolveLocale(parseContentFiles(files()), 'en');
     const withProduct = reviews.items.find((item) => item.product);
 
-    expect(withProduct?.product?.slug).toBe('kuura');
+    expect(withProduct?.product?.slug).toBe('birch-and-smoke');
     expect(withProduct?.product?.images[0].image).toMatch(/^\/uploads\//);
-    expect(reviews.items.find((item) => item.name === 'Laura')?.product).toBeUndefined();
+    expect(reviews.items.find((item) => item.name === 'Mikko L.')?.product).toBeUndefined();
   });
 });

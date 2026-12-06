@@ -1,43 +1,45 @@
 {
   "fi": {
-    "backgroundImage": "/uploads/placeholder-band.svg",
+    "backgroundImage": "/uploads/placeholder-reviews.svg",
     "items": [
       {
-        "quote": "Kuura tuoksuu juuri siltä, miltä tammikuun aamu järven jäällä tuntuu. [Esimerkkiarvostelu]",
-        "name": "Aino",
-        "detail": "Tampere",
-        "product": "kuura"
-      },
-      {
-        "quote": "Hienovarainen ja pitkäkestoinen. Saan kehuja joka kerta. [Esimerkkiarvostelu]",
-        "name": "Mikko",
+        "quote": "Koivu & savu tuoksuu järvenrannan saunalta loppukesästä. Minulta kysytään siitä joka kerta, kun käytän sitä.",
+        "name": "Anna K.",
         "detail": "Helsinki",
-        "product": "kanerva"
+        "product": "birch-and-smoke"
       },
       {
-        "quote": "Kaunis pakkaus ja vielä kauniimpi tuoksu. [Esimerkkiarvostelu]",
-        "name": "Laura"
+        "quote": "Tarpeeksi kevyt toimistoon ja tarpeeksi kiinnostava iltaan. Pullo näyttää kauniilta hyllylläkin.",
+        "name": "Mikko L.",
+        "detail": "Tampere"
+      },
+      {
+        "quote": "Vihdoin tuoksu, joka ei huuda. Pehmeä, puhdas ja kestää koko päivän.",
+        "name": "Sofia R.",
+        "detail": "Turku",
+        "product": "sea-salt-pine"
       }
     ]
   },
   "en": {
-    "backgroundImage": "/uploads/placeholder-band.svg",
+    "backgroundImage": "/uploads/placeholder-reviews.svg",
     "items": [
       {
-        "quote": "Kuura smells exactly like a January morning on a frozen lake feels. [Sample review]",
-        "name": "Aino",
-        "detail": "Tampere",
-        "product": "kuura"
-      },
-      {
-        "quote": "Subtle and long-lasting. I get compliments every time. [Sample review]",
-        "name": "Mikko",
+        "quote": "Birch & Smoke smells like the sauna by the lake at the end of summer. I get asked about it every time I wear it.",
+        "name": "Anna K.",
         "detail": "Helsinki",
-        "product": "kanerva"
+        "product": "birch-and-smoke"
       },
       {
-        "quote": "Beautiful packaging and an even more beautiful scent. [Sample review]",
-        "name": "Laura"
+        "quote": "Light enough for the office, interesting enough for the evening. The bottle looks beautiful on the shelf too.",
+        "name": "Mikko L.",
+        "detail": "Tampere"
+      },
+      {
+        "quote": "Finally a perfume that does not shout. Soft, clean and it lasts the whole day.",
+        "name": "Sofia R.",
+        "detail": "Turku",
+        "product": "sea-salt-pine"
       }
     ]
   }

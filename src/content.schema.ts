@@ -1,10 +1,9 @@
 // Mirrors public/admin/config.yml. Change both together.
 import { z } from 'zod';
 import { parseDropDate } from './app/content/dates';
+import { LOCALES, type Locale } from './app/i18n/locales';
 
-export const LOCALES = ['fi', 'en'] as const;
-export type Locale = (typeof LOCALES)[number];
-export const DEFAULT_LOCALE: Locale = 'fi';
+export { DEFAULT_LOCALE, LOCALES, type Locale } from './app/i18n/locales';
 
 export const BADGES = ['bestseller', 'limited', 'new'] as const;
 export type Badge = (typeof BADGES)[number];

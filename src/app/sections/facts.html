@@ -1,0 +1,21 @@
+<section class="container-site pt-section lg:pt-[120px]">
+  <ul class="grid grid-cols-2 gap-x-6 gap-y-8 sm:gap-x-10 sm:gap-y-16 lg:grid-cols-4">
+    @for (fact of facts().items; track $index) {
+      <li class="relative flex flex-col" [class]="cellClasses[$index] ?? cellClasses[1]">
+        <span class="font-serif text-base sm:text-lg" aria-hidden="true">{{ numeral($index) }}.</span>
+        <p class="mt-2 mb-4 font-serif text-base leading-snug sm:mt-5 sm:mb-8 sm:text-xl lg:mt-7 lg:mb-10 lg:text-[22px]">
+          {{ fact.text }}
+        </p>
+        <div class="relative mt-auto aspect-[4/5] w-full overflow-hidden bg-sand">
+          <img
+            [ngSrc]="fact.image"
+            [alt]="fact.imageAlt"
+            fill
+            sizes="(min-width: 1024px) 22vw, 45vw"
+            class="object-cover"
+          />
+        </div>
+      </li>
+    }
+  </ul>
+</section>

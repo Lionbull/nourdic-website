@@ -10,6 +10,9 @@ import { contentPlugin } from './scripts/vite-plugin-content';
 
 // https://vitejs.dev/config/
 export default defineConfig(() => ({
+  define: {
+    __BUILD_TIME__: JSON.stringify(new Date().toISOString()),
+  },
   build: {
     target: ['es2020'],
   },

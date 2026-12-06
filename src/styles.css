@@ -21,6 +21,7 @@
   --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
   --container-site: 1360px;
+  --container-hero: 1760px;
   --radius-hero: 12px;
 
   --spacing-section: 72px;
@@ -38,18 +39,15 @@
   }
 }
 
-@utility section-y {
-  padding-block: var(--spacing-section);
-
-  @variant lg {
-    padding-block: var(--spacing-section-lg);
-  }
-}
-
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 64px;
     -webkit-text-size-adjust: 100%;
+
+    @variant lg {
+      scroll-padding-top: 76px;
+    }
   }
 
   body {

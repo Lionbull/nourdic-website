@@ -1,0 +1,15 @@
+@let c = content();
+
+<app-header [settings]="c.settings" [locale]="c.locale" [showDropLink]="showDrop()" />
+
+<main id="main" tabindex="-1" class="focus:outline-none">
+  <app-hero [hero]="c.hero" [locale]="c.locale" />
+  <app-facts [facts]="c.facts" />
+  <app-products [collection]="c.collection" [products]="c.featuredProducts" [locale]="c.locale" />
+  @if (showDrop()) {
+    <app-countdown [drops]="c.drops" [now]="now()" [live]="live()" [locale]="c.locale" />
+  }
+  <app-reviews [reviews]="c.reviews" [locale]="c.locale" />
+</main>
+
+<app-footer [settings]="c.settings" [locale]="c.locale" [showDropLink]="showDrop()" />

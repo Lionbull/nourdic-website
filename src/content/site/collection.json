@@ -1,13 +1,13 @@
 {
   "fi": {
     "heading": "Kokoelma",
-    "intro": "Jokainen tuoksu syntyy pienessä erässä ja kertoo yhden pohjoisen hetken. [Täydennä]",
+    "intro": "Kolme tuoksua alkuun. Jokainen sekoitetaan ja pullotetaan käsin pienissä erissä.",
     "moreLabel": "Tutustu lisää",
     "moreUrl": "https://shop.example.com"
   },
   "en": {
     "heading": "The collection",
-    "intro": "Every scent is made in a small batch and tells of one Nordic moment. [Complete]",
+    "intro": "Three scents to start with. Each is blended and bottled by hand in small batches.",
     "moreLabel": "Discover more",
     "moreUrl": "https://shop.example.com"
   }

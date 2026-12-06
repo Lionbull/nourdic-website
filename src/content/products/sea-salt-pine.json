@@ -1,0 +1,28 @@
+{
+  "fi": {
+    "name": "Nº 03 Merisuola & mänty",
+    "description": "Raikas, vihreä ja mineraalinen",
+    "price": 89,
+    "size": 50,
+    "badge": "new",
+    "images": [
+      { "image": "/uploads/placeholder-product-03.svg", "alt": "Nº 03 Merisuola & mänty -hajuvesipullo hiekan sävyisellä taustalla" }
+    ],
+    "shopUrl": "https://shop.example.com/products/sea-salt-pine",
+    "featured": true,
+    "order": 3
+  },
+  "en": {
+    "name": "Nº 03 Sea Salt Pine",
+    "description": "Fresh, green and mineral",
+    "price": 89,
+    "size": 50,
+    "badge": "new",
+    "images": [
+      { "image": "/uploads/placeholder-product-03.svg", "alt": "Nº 03 Sea Salt Pine perfume bottle on a sand background" }
+    ],
+    "shopUrl": "https://shop.example.com/products/sea-salt-pine",
+    "featured": true,
+    "order": 3
+  }
+}

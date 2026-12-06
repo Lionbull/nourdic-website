@@ -1,0 +1,71 @@
+<section
+  id="reviews"
+  class="relative mt-section overflow-hidden bg-sand lg:mt-section-lg"
+  [attr.aria-label]="strings().reviews.region"
+>
+  <img [ngSrc]="reviews().backgroundImage" alt="" fill sizes="100vw" class="object-cover" />
+  <div
+    class="absolute inset-0 bg-linear-to-r from-text/55 via-text/30 to-text/5 lg:via-text/25 lg:to-transparent"
+    aria-hidden="true"
+  ></div>
+
+  @if (current(); as review) {
+    <div class="relative container-site grid min-h-[560px] py-20 lg:min-h-[620px] lg:grid-cols-12 lg:gap-x-10 lg:py-24">
+      <div class="flex flex-col lg:col-span-7">
+        <div class="flex-1" aria-live="polite" aria-atomic="true">
+          <blockquote>
+            <p class="font-serif text-[28px] leading-[1.25] text-surface sm:text-4xl lg:text-[42px]">
+              {{ strings().reviews.quote(review.quote) }}
+            </p>
+            <footer class="mt-6 font-serif text-lg text-surface lg:text-xl">
+              {{ review.name }}@if (review.detail) {
+                <span aria-hidden="true"> · </span><span class="sr-only">, </span>{{ review.detail }}
+              }
+            </footer>
+          </blockquote>
+        </div>
+
+        @if (count() > 1) {
+          <div class="mt-10 flex items-center gap-4">
+            <div></div>
+            <button
+              type="button"
+              class="flex size-12 items-center justify-center rounded-full border border-surface/80 text-surface transition-colors hover:bg-surface/15 focus-visible:outline-surface"
+              [attr.aria-label]="strings().reviews.previous"
+              (click)="previous()"
+            >
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M15 6l-6 6 6 6" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              class="flex size-12 items-center justify-center rounded-full border border-surface/80 text-surface transition-colors hover:bg-surface/15 focus-visible:outline-surface"
+              [attr.aria-label]="strings().reviews.next"
+              (click)="next()"
+            >
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M9 6l6 6-6 6" />
+              </svg>
+            </button>
+            <p class="ml-2 text-sm text-surface">{{ strings().reviews.position(index() + 1, count()) }}</p>
+          </div>
+        }
+      </div>
+
+      @if (review.product; as product) {
+        <div
+          class="relative hidden aspect-[4/5] w-full max-w-[240px] self-center xl:max-w-[280px] justify-self-center bg-sand lg:col-span-5 lg:block"
+        >
+          <img
+            [ngSrc]="product.images[0].image"
+            [alt]="product.images[0].alt"
+            fill
+            sizes="25vw"
+            class="object-cover"
+          />
+        </div>
+      }
+    </div>
+  }
+</section>

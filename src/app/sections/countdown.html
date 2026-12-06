@@ -1,0 +1,55 @@
+<section id="drop" class="container-site pt-section lg:pt-section-lg" aria-labelledby="drop-heading">
+  <div
+    class="flex flex-col items-center gap-4 border border-line bg-surface px-6 py-14 text-center sm:px-10 lg:gap-5 lg:py-[88px]"
+  >
+    @if (active(); as drop) {
+      <p class="text-[13px] tracking-[0.2em] text-accent-text uppercase">{{ drop.label }}</p>
+      <h2
+        id="drop-heading"
+        class="font-serif text-[36px] leading-none font-normal tracking-[0.04em] uppercase sm:text-5xl lg:text-[64px]"
+      >
+        {{ drop.headline }}
+      </h2>
+      <p class="max-w-[620px] leading-relaxed text-muted lg:text-lg">{{ drop.description }}</p>
+
+      <div class="mt-4 flex items-start gap-1 tabular-nums sm:gap-3" role="timer">
+        @for (unit of units(); track unit.label; let last = $last) {
+          <div class="flex min-w-14 flex-col items-center gap-1.5 sm:min-w-24">
+            <span
+              class="text-[36px] leading-none font-medium sm:text-6xl lg:text-[72px]"
+              [class.text-accent-text]="last"
+              >{{ unit.value }}</span
+            >
+            <span class="text-[11px] tracking-[0.16em] text-muted uppercase sm:text-xs">{{ unit.label }}</span>
+          </div>
+          @if (!last) {
+            <span class="text-[36px] leading-none text-line sm:text-6xl lg:text-[72px]" aria-hidden="true">:</span>
+          }
+        }
+      </div>
+
+      @if (drop.buttonLabel && drop.buttonUrl) {
+        <a
+          [href]="drop.buttonUrl"
+          [attr.target]="external(drop.buttonUrl) ? '_blank' : null"
+          [attr.rel]="external(drop.buttonUrl) ? 'noopener' : null"
+          class="mt-4 inline-flex h-12 items-center rounded-full bg-text px-7 text-[15px] font-medium text-surface transition-colors hover:bg-accent-text"
+        >
+          {{ drop.buttonLabel }}
+          @if (external(drop.buttonUrl)) {
+            <span class="sr-only">{{ strings().opensInNewTab }}</span>
+          }
+        </a>
+      }
+    } @else {
+      @if (drops().fallbackHeadline; as headline) {
+        <h2 id="drop-heading" class="font-serif text-[36px] leading-tight font-normal sm:text-5xl lg:text-[56px]">
+          {{ headline }}
+        </h2>
+      }
+      @if (drops().fallbackText; as text) {
+        <p class="max-w-[620px] leading-relaxed text-muted lg:text-lg">{{ text }}</p>
+      }
+    }
+  </div>
+</section>

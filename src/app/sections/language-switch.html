@@ -1,0 +1,17 @@
+<div role="group" [attr.aria-label]="strings().languageSwitch" [class]="groupClass()">
+  @for (option of options(); track option.locale; let last = $last) {
+    <a
+      [href]="option.href"
+      [attr.hreflang]="option.locale"
+      [attr.lang]="option.locale"
+      [attr.aria-label]="option.label + ' – ' + option.name"
+      [attr.aria-current]="option.current ? 'page' : null"
+      [class]="linkClass(option.current)"
+      (click)="switchTo($event, option.locale)"
+      >{{ option.label }}</a
+    >
+    @if (variant() === 'text' && !last) {
+      <span aria-hidden="true">/</span>
+    }
+  }
+</div>

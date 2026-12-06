@@ -2,57 +2,53 @@
   "fi": {
     "drops": [
       {
-        "date": "2027-01-15T18:00:00+02:00",
+        "date": "2027-01-15T18:00:00",
         "label": "Seuraava julkaisu",
-        "headline": "Talvikokoelma",
-        "description": "Kolme uutta tuoksua pakkasaamuista ja savusaunasta. Rajoitettu erä. [Täydennä]",
-        "buttonLabel": "Muistuta minua",
-        "buttonUrl": "https://shop.example.com/talvi"
+        "headline": "Frost Bloom",
+        "description": "Talven julkaisumme: kylmää ilmaa, valkoisia kukkia ja häivähdys vaniljaa."
       },
       {
-        "date": "2026-11-20T18:00:00+02:00",
+        "date": "2026-12-12T18:00:00+02:00",
+        "label": "Seuraava julkaisu",
+        "headline": "Amber Dusk",
+        "description": "Lämmin syystuoksu meripihkaa, pihkaa ja kuivaa heinää. Vain [XX] pulloa.",
+        "buttonLabel": "Seuraa Instagramissa",
+        "buttonUrl": "https://www.instagram.com/nourdic"
+      },
+      {
+        "date": "2026-10-01T18:00:00+03:00",
         "label": "Julkaisu",
-        "headline": "Syyskokoelma",
-        "description": "Mennyt julkaisu – ei näy sivulla.",
-        "buttonLabel": "",
-        "buttonUrl": ""
-      },
-      {
-        "date": "2027-03-20T12:00:00.000",
-        "label": "Tulossa",
-        "headline": "Kevätpäiväntasaus",
-        "description": "Kevään ensimmäinen tuoksu. [Täydennä]"
+        "headline": "Mennyt julkaisu",
+        "description": "Mennyt julkaisu jää listaan, mutta sitä ei näytetä sivulla."
       }
     ],
     "fallbackHeadline": "Uusia tuoksuja on tulossa",
-    "fallbackText": "Seuraa meitä Instagramissa, niin kuulet ensimmäisenä seuraavasta julkaisusta."
+    "fallbackText": "Seuraa meitä Instagramissa, niin kuulet seuraavasta julkaisusta ensimmäisenä."
   },
   "en": {
     "drops": [
       {
-        "date": "2027-01-15T18:00:00+02:00",
+        "date": "2027-01-15T18:00:00",
         "label": "Next drop",
-        "headline": "The winter collection",
-        "description": "Three new scents of frosty mornings and the smoke sauna. Limited edition. [Complete]",
-        "buttonLabel": "Remind me",
-        "buttonUrl": "https://shop.example.com/winter"
+        "headline": "Frost Bloom",
+        "description": "Our winter release: cold air, white flowers and a trace of vanilla."
       },
       {
-        "date": "2026-11-20T18:00:00+02:00",
+        "date": "2026-12-12T18:00:00+02:00",
+        "label": "Next drop",
+        "headline": "Amber Dusk",
+        "description": "A warm autumn scent of amber, resin and dry grass. Limited to [XX] bottles.",
+        "buttonLabel": "Follow on Instagram",
+        "buttonUrl": "https://www.instagram.com/nourdic"
+      },
+      {
+        "date": "2026-10-01T18:00:00+03:00",
         "label": "Drop",
-        "headline": "The autumn collection",
-        "description": "Past drop – not shown on the page.",
-        "buttonLabel": "",
-        "buttonUrl": ""
-      },
-      {
-        "date": "2027-03-20T12:00:00.000",
-        "label": "Coming up",
-        "headline": "Spring equinox",
-        "description": "The first scent of spring. [Complete]"
+        "headline": "Past drop",
+        "description": "Past drops can stay in the list; they are not shown on the page."
       }
     ],
     "fallbackHeadline": "New scents are on their way",
-    "fallbackText": "Follow us on Instagram to be the first to hear about the next drop."
+    "fallbackText": "Follow us on Instagram to hear about the next release first."
   }
 }

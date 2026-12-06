@@ -1,0 +1,30 @@
+{
+  "fi": {
+    "name": "Nº 01 Koivu & savu",
+    "description": "Puinen, lämmin ja hienovaraisen savuinen",
+    "price": 89,
+    "size": 50,
+    "badge": "bestseller",
+    "images": [
+      { "image": "/uploads/placeholder-product-01.svg", "alt": "Nº 01 Koivu & savu -hajuvesipullo hiekan sävyisellä taustalla" }
+    ],
+    "shopUrl": "https://shop.example.com/products/birch-and-smoke",
+    "featured": true,
+    "order": 1,
+    "notes": { "top": ["Koivu"], "heart": ["Tervas"], "base": ["Savu", "Myski"] }
+  },
+  "en": {
+    "name": "Nº 01 Birch & Smoke",
+    "description": "Woody, warm and quietly smoky",
+    "price": 89,
+    "size": 50,
+    "badge": "bestseller",
+    "images": [
+      { "image": "/uploads/placeholder-product-01.svg", "alt": "Nº 01 Birch & Smoke perfume bottle on a sand background" }
+    ],
+    "shopUrl": "https://shop.example.com/products/birch-and-smoke",
+    "featured": true,
+    "order": 1,
+    "notes": { "top": ["Birch"], "heart": ["Pine tar"], "base": ["Smoke", "Musk"] }
+  }
+}
