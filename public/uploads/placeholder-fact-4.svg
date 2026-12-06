@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
   <rect width="800" height="1000" fill="#9FA59A"/>
   <path d="M0 300 Q 200 260 400 300 T 800 300" stroke="#C3C7BE" stroke-width="10" fill="none"/>
   <path d="M0 380 Q 200 340 400 380 T 800 380" stroke="#C3C7BE" stroke-width="6" fill="none" opacity="0.7"/>
