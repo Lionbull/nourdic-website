@@ -1,0 +1,205 @@
+# Sveltia CMS configuration for the Nourdic website
+# Location in repo: public/admin/config.yml
+# Field names here are the contract with src/content.schema.ts. Change both together.
+
+backend:
+  name: github
+  repo: OWNER/nourdic            # TODO: GitHub owner/repo
+  branch: main
+  base_url: https://sveltia-cms-auth.SUBDOMAIN.workers.dev   # TODO: auth worker URL
+
+site_url: https://nourdic.fi     # TODO: final domain
+media_folder: public/uploads
+public_folder: /uploads
+
+# Convert uploads to WebP and cap their size (verify option names against current Sveltia docs)
+media_libraries:
+  default:
+    config:
+      transformations:
+        raster_image:
+          format: webp
+          quality: 85
+          width: 2000
+          height: 2000
+
+i18n:
+  structure: single_file
+  locales: [fi, en]
+  default_locale: fi
+
+collections:
+  # ---------------------------------------------------------------- Products
+  - name: products
+    label: Products
+    label_singular: Product
+    folder: src/content/products
+    extension: json
+    format: json
+    create: true
+    identifier_field: name
+    slug: "{{slug}}"
+    summary: "{{name}} — {{price}} €"
+    sortable_fields: [order, name]
+    i18n: true
+    fields:
+      - { name: name, label: Name, widget: string, i18n: true }
+      - { name: description, label: Short description (one line), widget: string, i18n: true }
+      - { name: price, label: Price (€), widget: number, value_type: float, min: 0, i18n: duplicate }
+      - { name: size, label: Size (ml), widget: number, value_type: int, required: false, i18n: duplicate }
+      - name: badge
+        label: Badge
+        widget: select
+        i18n: duplicate
+        required: false
+        options:
+          - { label: Best seller, value: bestseller }
+          - { label: Limited edition, value: limited }
+          - { label: New, value: new }
+      - name: images
+        label: Photos
+        widget: list
+        i18n: duplicate
+        min: 1
+        fields:
+          - { name: image, label: Image, widget: image }
+          - { name: alt, label: Alt text, widget: string, i18n: true }
+      - { name: shopUrl, label: Link to shop, widget: string, required: false, i18n: duplicate, hint: "Full URL of this product in the external shop" }
+      - { name: featured, label: Show on home page, widget: boolean, default: true, i18n: duplicate }
+      - { name: order, label: Order on home page, widget: number, value_type: int, default: 1, i18n: duplicate }
+      - name: notes
+        label: Scent notes
+        widget: object
+        required: false
+        i18n: true
+        fields:
+          - { name: top, label: Top notes, widget: list, required: false }
+          - { name: heart, label: Heart notes, widget: list, required: false }
+          - { name: base, label: Base notes, widget: list, required: false }
+
+  # ---------------------------------------------------------------- Site sections
+  - name: site
+    label: Site content
+    i18n: true
+    files:
+      - name: settings
+        label: Header, footer & SEO
+        file: src/content/site/settings.json
+        format: json
+        i18n: true
+        fields:
+          - { name: siteTitle, label: Browser tab title, widget: string, i18n: true }
+          - { name: metaDescription, label: Search engine description, widget: text, i18n: true }
+          - { name: ogImage, label: Social sharing image, widget: image, required: false, i18n: duplicate }
+          - { name: brandSentence, label: Footer brand sentence, widget: string, i18n: true }
+          - name: nav
+            label: Navigation labels
+            widget: object
+            i18n: true
+            fields:
+              - { name: products, label: Products, widget: string }
+              - { name: drop, label: Next drop, widget: string }
+              - { name: reviews, label: Reviews, widget: string }
+              - { name: contact, label: Contact, widget: string }
+          - { name: email, label: Email, widget: string, i18n: duplicate }
+          - { name: phone, label: Phone, widget: string, required: false, i18n: duplicate }
+          - { name: city, label: City, widget: string, required: false, i18n: true }
+          - name: social
+            label: Social links
+            widget: list
+            required: false
+            i18n: duplicate
+            fields:
+              - { name: platform, label: Platform name, widget: string }
+              - { name: url, label: URL, widget: string }
+          - { name: privacyUrl, label: Privacy policy link, widget: string, required: false, i18n: true }
+
+      - name: hero
+        label: Hero banner
+        file: src/content/site/hero.json
+        format: json
+        i18n: true
+        fields:
+          - { name: image, label: Image, widget: image, i18n: duplicate }
+          - { name: imageAlt, label: Image alt text, widget: string, i18n: true }
+          - { name: headline, label: Headline, widget: string, i18n: true }
+          - { name: subline, label: Subline, widget: string, i18n: true }
+          - { name: buttonLabel, label: Button label, widget: string, i18n: true }
+
+      - name: facts
+        label: Quick facts
+        file: src/content/site/facts.json
+        format: json
+        i18n: true
+        fields:
+          - name: items
+            label: Facts (exactly 4)
+            widget: list
+            min: 4
+            max: 4
+            i18n: true
+            fields:
+              - { name: text, label: Text, widget: text }
+              - { name: image, label: Image, widget: image }
+              - { name: imageAlt, label: Image alt text, widget: string }
+
+      - name: collection
+        label: Product section
+        file: src/content/site/collection.json
+        format: json
+        i18n: true
+        fields:
+          - { name: heading, label: Heading, widget: string, i18n: true }
+          - { name: intro, label: Intro text, widget: text, i18n: true }
+          - { name: moreLabel, label: '"Discover more" label', widget: string, i18n: true }
+          - { name: moreUrl, label: '"Discover more" link', widget: string, required: false, i18n: duplicate }
+
+      - name: drops
+        label: Product drops (countdown)
+        file: src/content/site/drops.json
+        format: json
+        i18n: true
+        fields:
+          - name: drops
+            label: Drops
+            label_singular: Drop
+            widget: list
+            required: false
+            i18n: true
+            summary: "{{headline}} — {{date}}"
+            hint: The page counts down to the next future date and moves on to the following drop automatically.
+            fields:
+              - { name: date, label: Date and time (Finnish time), widget: datetime, picker_utc: false }
+              - { name: label, label: Small label above headline, widget: string }
+              - { name: headline, label: Headline, widget: string }
+              - { name: description, label: Description, widget: text }
+              - { name: buttonLabel, label: Button label, widget: string, required: false }
+              - { name: buttonUrl, label: Button link, widget: string, required: false }
+          - { name: fallbackHeadline, label: Headline when no drops are scheduled, widget: string, required: false, i18n: true }
+          - { name: fallbackText, label: Text when no drops are scheduled, widget: text, required: false, i18n: true }
+
+      - name: reviews
+        label: Reviews
+        file: src/content/site/reviews.json
+        format: json
+        i18n: true
+        fields:
+          - { name: backgroundImage, label: Background image, widget: image, i18n: duplicate }
+          - name: items
+            label: Reviews
+            label_singular: Review
+            widget: list
+            i18n: true
+            summary: "{{name}}"
+            fields:
+              - { name: quote, label: Quote, widget: text }
+              - { name: name, label: Name, widget: string }
+              - { name: detail, label: Detail (e.g. city), widget: string, required: false }
+              - name: product
+                label: Related product
+                widget: relation
+                required: false
+                collection: products
+                value_field: "{{slug}}"
+                search_fields: [name]
+                display_fields: [name]
