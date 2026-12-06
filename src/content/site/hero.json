@@ -1,0 +1,16 @@
+{
+  "fi": {
+    "image": "/uploads/placeholder-hero.svg",
+    "imageAlt": "Hajuvesipullo kivellä aamuvalossa [vaihda kuvan mukaan]",
+    "headline": "Tuoksu, hitaasti.",
+    "subline": "Käsin sekoitettuja tuoksuja pohjoisen metsistä ja rannoilta.",
+    "buttonLabel": "Osta nyt"
+  },
+  "en": {
+    "image": "/uploads/placeholder-hero.svg",
+    "imageAlt": "Perfume bottle on a stone in morning light [replace to match image]",
+    "headline": "Scent, slowly.",
+    "subline": "Hand-blended fragrances from Nordic forests and shores.",
+    "buttonLabel": "Shop now"
+  }
+}

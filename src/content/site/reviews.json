@@ -1,0 +1,44 @@
+{
+  "fi": {
+    "backgroundImage": "/uploads/placeholder-band.svg",
+    "items": [
+      {
+        "quote": "Kuura tuoksuu juuri siltä, miltä tammikuun aamu järven jäällä tuntuu. [Esimerkkiarvostelu]",
+        "name": "Aino",
+        "detail": "Tampere",
+        "product": "kuura"
+      },
+      {
+        "quote": "Hienovarainen ja pitkäkestoinen. Saan kehuja joka kerta. [Esimerkkiarvostelu]",
+        "name": "Mikko",
+        "detail": "Helsinki",
+        "product": "kanerva"
+      },
+      {
+        "quote": "Kaunis pakkaus ja vielä kauniimpi tuoksu. [Esimerkkiarvostelu]",
+        "name": "Laura"
+      }
+    ]
+  },
+  "en": {
+    "backgroundImage": "/uploads/placeholder-band.svg",
+    "items": [
+      {
+        "quote": "Kuura smells exactly like a January morning on a frozen lake feels. [Sample review]",
+        "name": "Aino",
+        "detail": "Tampere",
+        "product": "kuura"
+      },
+      {
+        "quote": "Subtle and long-lasting. I get compliments every time. [Sample review]",
+        "name": "Mikko",
+        "detail": "Helsinki",
+        "product": "kanerva"
+      },
+      {
+        "quote": "Beautiful packaging and an even more beautiful scent. [Sample review]",
+        "name": "Laura"
+      }
+    ]
+  }
+}

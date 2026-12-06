@@ -55,14 +55,19 @@ src/
     site/drops.json       countdown drops
     site/reviews.json
     products/*.json       one file per product
-  content.schema.ts       Zod schemas + inferred types
+  content.schema.ts       Zod schemas + inferred types + parseContentFiles (build time only)
+  content-modules.d.ts    types for the virtual:nourdic-content/<locale> modules
   app/
-    content/content.ts    loads + validates all content, returns typed, locale-resolved data
+    content/content.ts    LocaleContent types + resolveLocale (pure; type-only imports from the schema)
+    content/dates.ts      parseDropDate (no-offset dates = Europe/Helsinki)
     i18n/ui.ts            small UI strings per locale
     sections/             header, hero, facts, products, countdown, reviews, footer components
     pages/index.page.ts   Finnish home ("/")
     pages/en/index.page.ts English home ("/en/")
-scripts/validate-content.ts
+scripts/
+  content-files.ts        reads + validates content from disk (incl. missing /uploads files)
+  vite-plugin-content.ts  Vite plugin serving virtual:nourdic-content/<locale>
+  validate-content.ts     `npm run validate`
 ```
 
 Remove the Blog template's sample posts, blog routes and `@analogjs/content` usage once the home page works. We do not need Markdown content.
@@ -78,9 +83,9 @@ Sveltia uses `i18n.structure: single_file`, so every translatable file looks lik
 }
 ```
 
-Non-translated fields (images, prices, dates, URLs) are duplicated into both locales by the CMS. `content.ts` takes a locale and returns that locale's object.
+Non-translated fields (images, prices, dates, URLs) are duplicated into both locales by the CMS. `resolveLocale` in `content.ts` takes a locale and returns that locale's object.
 
-Load files with `import.meta.glob('/src/content/**/*.json', { eager: true })` so content is bundled at build time. Check that Vite resolves this correctly in Analog's prerender.
+Content is validated **only at build time**, never in the browser. `scripts/vite-plugin-content.ts` runs in Node: it reads the JSON files, validates them with Zod (failing the build on any problem), and serves `virtual:nourdic-content/fi` and `virtual:nourdic-content/en`, each containing only that locale's resolved data as plain JSON. Each page imports its own locale's module and passes it down to the sections. Browser code must never import values from `content.schema.ts` (type imports are fine), so neither Zod nor the other locale reaches the client bundle. `npm run validate` uses the same loader (`scripts/content-files.ts`).
 
 Field names per file are defined in `public/admin/config.yml`. Mirror them exactly in `src/content.schema.ts`. Required vs optional follows `required: false` in the config.
 
@@ -143,8 +148,8 @@ Per locale: `<html lang>`, `<title>`, meta description and Open Graph tags from 
 ## Build and scripts
 
 - `npm run validate`: parses every content file with the Zod schemas and exits non-zero with readable errors (file, locale, field).
-- `npm run build`: runs `validate` first, then the Analog static build.
-- `npm test`: Vitest (comes with Analog) for `getActiveDrop` and `content.ts`.
+- `npm run build`: runs `validate` first, then the Analog static build. Analog writes an empty page with status 200 when a route throws during prerendering, so a hook in `vite.config.ts` fails the build for any prerendered HTML page without a `<main>` element. Every page (including 404) must render `<main>`.
+- `npm test`: Vitest (comes with Analog) for `getActiveDrop`, date parsing, the schemas and `content.ts`.
 - The build must work offline (no network during build).
 
 ## Phases

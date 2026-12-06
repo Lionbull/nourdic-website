@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1200" viewBox="0 0 2000 1200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8DCC8"/>
+      <stop offset="1" stop-color="#B08D5E"/>
+    </linearGradient>
+  </defs>
+  <rect width="2000" height="1200" fill="url(#g)"/>
+  <text x="1000" y="600" font-family="Georgia, serif" font-size="64" fill="#2B2620" fill-opacity="0.35" text-anchor="middle">Hero image placeholder</text>
+</svg>

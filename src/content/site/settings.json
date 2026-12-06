@@ -1,0 +1,38 @@
+{
+  "fi": {
+    "siteTitle": "Nourdic – Pohjoisen tuoksut",
+    "metaDescription": "Nourdic on pieni suomalainen hajuvesitalo. Käsin sekoitettuja tuoksuja pohjoisen luonnosta. [Täydennä kuvaus]",
+    "ogImage": "/uploads/placeholder-hero.svg",
+    "brandSentence": "Pieniä eriä, hitaasti kypsytettyjä tuoksuja pohjoisesta. [Täydennä]",
+    "nav": {
+      "products": "Tuotteet",
+      "drop": "Seuraava julkaisu",
+      "reviews": "Arvostelut",
+      "contact": "Yhteystiedot"
+    },
+    "email": "hello@nourdic.fi",
+    "phone": "+358 40 000 0000",
+    "city": "[Kaupunki], Suomi",
+    "social": [
+      { "platform": "Instagram", "url": "https://www.instagram.com/nourdic" }
+    ]
+  },
+  "en": {
+    "siteTitle": "Nourdic – Scents of the North",
+    "metaDescription": "Nourdic is a small Finnish perfume house. Hand-blended scents from Nordic nature. [Complete description]",
+    "ogImage": "/uploads/placeholder-hero.svg",
+    "brandSentence": "Small batches of slowly matured scents from the North. [Complete]",
+    "nav": {
+      "products": "Products",
+      "drop": "Next drop",
+      "reviews": "Reviews",
+      "contact": "Contact"
+    },
+    "email": "hello@nourdic.fi",
+    "phone": "+358 40 000 0000",
+    "city": "[City], Finland",
+    "social": [
+      { "platform": "Instagram", "url": "https://www.instagram.com/nourdic" }
+    ]
+  }
+}

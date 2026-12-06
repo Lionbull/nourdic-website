@@ -1,0 +1,24 @@
+{
+  "fi": {
+    "name": "Lumo",
+    "description": "Pehmeä vanilja ja koivu. Ei näy etusivulla. [Täydennä]",
+    "price": 79,
+    "images": [
+      { "image": "/uploads/placeholder-square.svg", "alt": "Lumo-hajuvesipullo valkoista taustaa vasten" }
+    ],
+    "shopUrl": "https://shop.example.com/products/lumo",
+    "featured": false,
+    "order": 4
+  },
+  "en": {
+    "name": "Lumo",
+    "description": "Soft vanilla and birch. Not shown on the home page. [Complete]",
+    "price": 79,
+    "images": [
+      { "image": "/uploads/placeholder-square.svg", "alt": "Lumo perfume bottle against a white background" }
+    ],
+    "shopUrl": "https://shop.example.com/products/lumo",
+    "featured": false,
+    "order": 4
+  }
+}

@@ -9,10 +9,11 @@
     "ng": "ng",
     "dev": "vite",
     "start": "npm run dev",
-    "build": "vite build",
+    "validate": "tsx scripts/validate-content.ts",
+    "build": "npm run validate && vite build",
     "watch": "vite build --watch",
     "test": "vitest",
-    "preview": "node dist/analog/server/index.mjs"
+    "preview": "vite preview --outDir dist/analog/public"
   },
   "private": true,
   "dependencies": {
@@ -41,6 +42,7 @@
     "@angular/compiler-cli": "^22.0.0",
     "@tailwindcss/postcss": "^4.2.2",
     "@tailwindcss/vite": "^4.2.2",
+    "@types/node": "^24.19.4",
     "jsdom": "^22.0.0",
     "postcss": "^8.5.6",
     "rollup": "^4.40.0",

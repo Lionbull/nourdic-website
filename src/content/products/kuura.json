@@ -1,0 +1,38 @@
+{
+  "fi": {
+    "name": "Kuura",
+    "description": "Raikas ja kirkas kuin pakkasaamu. [Täydennä]",
+    "price": 89,
+    "size": 50,
+    "badge": "bestseller",
+    "images": [
+      { "image": "/uploads/placeholder-square.svg", "alt": "Kuura-hajuvesipullo valkoista taustaa vasten" }
+    ],
+    "shopUrl": "https://shop.example.com/products/kuura",
+    "featured": true,
+    "order": 1,
+    "notes": {
+      "top": ["Kataja", "Bergamotti"],
+      "heart": ["Kielo"],
+      "base": ["Valkoinen myski"]
+    }
+  },
+  "en": {
+    "name": "Kuura",
+    "description": "Crisp and clear like a frosty morning. [Complete]",
+    "price": 89,
+    "size": 50,
+    "badge": "bestseller",
+    "images": [
+      { "image": "/uploads/placeholder-square.svg", "alt": "Kuura perfume bottle against a white background" }
+    ],
+    "shopUrl": "https://shop.example.com/products/kuura",
+    "featured": true,
+    "order": 1,
+    "notes": {
+      "top": ["Juniper", "Bergamot"],
+      "heart": ["Lily of the valley"],
+      "base": ["White musk"]
+    }
+  }
+}

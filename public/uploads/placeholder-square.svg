@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#FFFFFF"/>
+  <rect x="380" y="300" width="240" height="420" fill="#E8DCC8" stroke="#B08D5E" stroke-width="4"/>
+  <rect x="440" y="230" width="120" height="70" fill="#B08D5E"/>
+  <text x="500" y="860" font-family="Georgia, serif" font-size="40" fill="#2B2620" fill-opacity="0.35" text-anchor="middle">Product placeholder</text>
+</svg>

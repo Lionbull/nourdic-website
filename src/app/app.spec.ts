@@ -12,6 +12,8 @@ describe('App', () => {
     }).compileComponents();
   });
 
+  it.todo('sets <html lang="en"> on /en/ (Phase 5, currently "fi" on every page)');
+
   it('should create the app', () => {
     const fixture = TestBed.createComponent(App);
     const app = fixture.componentInstance;

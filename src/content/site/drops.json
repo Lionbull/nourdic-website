@@ -1,0 +1,58 @@
+{
+  "fi": {
+    "drops": [
+      {
+        "date": "2027-01-15T18:00:00+02:00",
+        "label": "Seuraava julkaisu",
+        "headline": "Talvikokoelma",
+        "description": "Kolme uutta tuoksua pakkasaamuista ja savusaunasta. Rajoitettu erä. [Täydennä]",
+        "buttonLabel": "Muistuta minua",
+        "buttonUrl": "https://shop.example.com/talvi"
+      },
+      {
+        "date": "2026-11-20T18:00:00+02:00",
+        "label": "Julkaisu",
+        "headline": "Syyskokoelma",
+        "description": "Mennyt julkaisu – ei näy sivulla.",
+        "buttonLabel": "",
+        "buttonUrl": ""
+      },
+      {
+        "date": "2027-03-20T12:00:00.000",
+        "label": "Tulossa",
+        "headline": "Kevätpäiväntasaus",
+        "description": "Kevään ensimmäinen tuoksu. [Täydennä]"
+      }
+    ],
+    "fallbackHeadline": "Uusia tuoksuja on tulossa",
+    "fallbackText": "Seuraa meitä Instagramissa, niin kuulet ensimmäisenä seuraavasta julkaisusta."
+  },
+  "en": {
+    "drops": [
+      {
+        "date": "2027-01-15T18:00:00+02:00",
+        "label": "Next drop",
+        "headline": "The winter collection",
+        "description": "Three new scents of frosty mornings and the smoke sauna. Limited edition. [Complete]",
+        "buttonLabel": "Remind me",
+        "buttonUrl": "https://shop.example.com/winter"
+      },
+      {
+        "date": "2026-11-20T18:00:00+02:00",
+        "label": "Drop",
+        "headline": "The autumn collection",
+        "description": "Past drop – not shown on the page.",
+        "buttonLabel": "",
+        "buttonUrl": ""
+      },
+      {
+        "date": "2027-03-20T12:00:00.000",
+        "label": "Coming up",
+        "headline": "Spring equinox",
+        "description": "The first scent of spring. [Complete]"
+      }
+    ],
+    "fallbackHeadline": "New scents are on their way",
+    "fallbackText": "Follow us on Instagram to be the first to hear about the next drop."
+  }
+}

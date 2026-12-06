@@ -1,0 +1,28 @@
+{
+  "fi": {
+    "name": "Kanerva",
+    "description": "Lämmin ja kukkainen, elokuun nummilta. [Täydennä]",
+    "price": 89,
+    "size": 50,
+    "badge": "new",
+    "images": [
+      { "image": "/uploads/placeholder-square.svg", "alt": "Kanerva-hajuvesipullo valkoista taustaa vasten" }
+    ],
+    "shopUrl": "https://shop.example.com/products/kanerva",
+    "featured": true,
+    "order": 2
+  },
+  "en": {
+    "name": "Kanerva",
+    "description": "Warm and floral, from the August heaths. [Complete]",
+    "price": 89,
+    "size": 50,
+    "badge": "new",
+    "images": [
+      { "image": "/uploads/placeholder-square.svg", "alt": "Kanerva perfume bottle against a white background" }
+    ],
+    "shopUrl": "https://shop.example.com/products/kanerva",
+    "featured": true,
+    "order": 2
+  }
+}

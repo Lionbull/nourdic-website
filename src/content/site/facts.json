@@ -1,0 +1,50 @@
+{
+  "fi": {
+    "items": [
+      {
+        "text": "Sekoitettu käsin Suomessa pienissä erissä.",
+        "image": "/uploads/placeholder-portrait.svg",
+        "imageAlt": "Käsi sekoittaa tuoksua lasiastiassa [vaihda kuvan mukaan]"
+      },
+      {
+        "text": "Raaka-aineita pohjoisesta luonnosta.",
+        "image": "/uploads/placeholder-portrait.svg",
+        "imageAlt": "Kanervaa ja jäkälää metsänpohjalla [vaihda kuvan mukaan]"
+      },
+      {
+        "text": "Kypsytetään vähintään kuusi viikkoa.",
+        "image": "/uploads/placeholder-portrait.svg",
+        "imageAlt": "Pulloja hyllyllä hämärässä huoneessa [vaihda kuvan mukaan]"
+      },
+      {
+        "text": "Kierrätettävä lasi ja paperi.",
+        "image": "/uploads/placeholder-portrait.svg",
+        "imageAlt": "Pakkaus luonnonvalkoisesta paperista [vaihda kuvan mukaan]"
+      }
+    ]
+  },
+  "en": {
+    "items": [
+      {
+        "text": "Hand-blended in Finland in small batches.",
+        "image": "/uploads/placeholder-portrait.svg",
+        "imageAlt": "A hand blending fragrance in a glass vessel [replace to match image]"
+      },
+      {
+        "text": "Ingredients from Nordic nature.",
+        "image": "/uploads/placeholder-portrait.svg",
+        "imageAlt": "Heather and lichen on the forest floor [replace to match image]"
+      },
+      {
+        "text": "Matured for at least six weeks.",
+        "image": "/uploads/placeholder-portrait.svg",
+        "imageAlt": "Bottles on a shelf in a dim room [replace to match image]"
+      },
+      {
+        "text": "Recyclable glass and paper.",
+        "image": "/uploads/placeholder-portrait.svg",
+        "imageAlt": "Packaging made of natural white paper [replace to match image]"
+      }
+    ]
+  }
+}
