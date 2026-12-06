@@ -5,13 +5,15 @@
         "date": "2027-01-15T18:00:00",
         "label": "Seuraava julkaisu",
         "headline": "Frost Bloom",
-        "description": "Talven julkaisumme: kylmää ilmaa, valkoisia kukkia ja häivähdys vaniljaa."
+        "description": "Talven julkaisumme: kylmää ilmaa, valkoisia kukkia ja häivähdys vaniljaa.",
+        "buttonLabel": "",
+        "buttonUrl": ""
       },
       {
         "date": "2026-12-12T18:00:00+02:00",
         "label": "Seuraava julkaisu",
         "headline": "Amber Dusk",
-        "description": "Lämmin syystuoksu meripihkaa, pihkaa ja kuivaa heinää. Vain [XX] pulloa.",
+        "description": "Lämmin syystuoksu meripihkaa, pihkaa ja kuivaa heinää. Vain 100 pulloa.",
         "buttonLabel": "Seuraa Instagramissa",
         "buttonUrl": "https://www.instagram.com/nourdic"
       },
@@ -19,7 +21,9 @@
         "date": "2026-10-01T18:00:00+03:00",
         "label": "Julkaisu",
         "headline": "Mennyt julkaisu",
-        "description": "Mennyt julkaisu jää listaan, mutta sitä ei näytetä sivulla."
+        "description": "Mennyt julkaisu jää listaan, mutta sitä ei näytetä sivulla.",
+        "buttonLabel": "",
+        "buttonUrl": ""
       }
     ],
     "fallbackHeadline": "Uusia tuoksuja on tulossa",
