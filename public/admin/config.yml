@@ -4,11 +4,11 @@
 
 backend:
   name: github
-  repo: OWNER/nourdic            # TODO: GitHub owner/repo
-  branch: main
-  base_url: https://sveltia-cms-auth.SUBDOMAIN.workers.dev   # TODO: auth worker URL
+  repo: Lionbull/nourdic-website
+  branch: master
+  base_url: https://sveltia-cms-auth.SUBDOMAIN.workers.dev   # filled in at step 5
 
-site_url: https://nourdic.fi     # TODO: final domain
+site_url: https://nourdicscent.com
 media_folder: public/uploads
 public_folder: /uploads
 
