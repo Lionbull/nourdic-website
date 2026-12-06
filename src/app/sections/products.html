@@ -9,16 +9,38 @@
   <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
     @for (product of products(); track product.slug) {
       <li>
-        @if (product.shopUrl) {
-          <a [href]="product.shopUrl" target="_blank" rel="noopener" class="group flex h-full flex-col bg-surface p-2.5 pb-5">
-            <ng-container *ngTemplateOutlet="card; context: { $implicit: product }" />
-            <span class="sr-only">{{ strings().opensInNewTab }}</span>
-          </a>
-        } @else {
-          <div class="flex h-full flex-col bg-surface p-2.5 pb-5">
-            <ng-container *ngTemplateOutlet="card; context: { $implicit: product }" />
+        <!-- Without a shop URL the anchor has no href, so it is plain content rather than a link. -->
+        <a
+          [attr.href]="product.shopUrl ?? null"
+          [attr.target]="product.shopUrl ? '_blank' : null"
+          [attr.rel]="product.shopUrl ? 'noopener' : null"
+          class="flex h-full flex-col bg-surface p-2.5 pb-5"
+          [class.group]="!!product.shopUrl"
+        >
+          <div class="relative aspect-square overflow-hidden bg-sand">
+            <img
+              [ngSrc]="product.images[0].image"
+              [alt]="product.images[0].alt"
+              fill
+              sizes="(min-width: 1024px) 31vw, (min-width: 640px) 46vw, 100vw"
+              class="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+            />
+            @if (product.badge; as badge) {
+              <span class="absolute top-3 left-3 bg-surface px-3 py-2 text-sm leading-none">
+                <em class="font-serif text-base">{{ strings().badges[badge].first }}</em>
+                {{ strings().badges[badge].second }}
+              </span>
+            }
           </div>
-        }
+          <div class="mt-4 flex items-baseline justify-between gap-4 px-1.5">
+            <span class="text-lg font-medium group-hover:text-accent-text">{{ product.name }}</span>
+            <span class="shrink-0 text-muted">{{ price(product.price) }}</span>
+          </div>
+          <p class="mt-1 truncate px-1.5 text-[15px] text-muted">{{ product.description }}</p>
+          @if (product.shopUrl) {
+            <span class="sr-only">{{ strings().opensInNewTab }}</span>
+          }
+        </a>
       </li>
     }
   </ul>
@@ -39,26 +61,3 @@
     </div>
   }
 </section>
-
-<ng-template #card let-product>
-  <div class="relative aspect-square overflow-hidden bg-sand">
-    <img
-      [ngSrc]="product.images[0].image"
-      [alt]="product.images[0].alt"
-      fill
-      sizes="(min-width: 1024px) 31vw, (min-width: 640px) 46vw, 100vw"
-      class="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
-    />
-    @if (product.badge) {
-      <span class="absolute top-3 left-3 bg-surface px-3 py-2 text-sm leading-none">
-        <em class="font-serif text-base">{{ strings().badges[product.badge].first }}</em>
-        {{ strings().badges[product.badge].second }}
-      </span>
-    }
-  </div>
-  <div class="mt-4 flex items-baseline justify-between gap-4 px-1.5">
-    <span class="text-lg font-medium group-hover:text-accent-text">{{ product.name }}</span>
-    <span class="shrink-0 text-muted">{{ price(product.price) }}</span>
-  </div>
-  <p class="mt-1 truncate px-1.5 text-[15px] text-muted">{{ product.description }}</p>
-</ng-template>

@@ -1,4 +1,4 @@
-import { NgOptimizedImage, NgTemplateOutlet } from '@angular/common';
+import { NgOptimizedImage } from '@angular/common';
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 import type { Collection } from '../../content.schema';
 import type { ProductEntry } from '../content/content';
@@ -8,7 +8,7 @@ import { ui } from '../i18n/ui';
 
 @Component({
   selector: 'app-products',
-  imports: [NgOptimizedImage, NgTemplateOutlet],
+  imports: [NgOptimizedImage],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './products.html',
 })
